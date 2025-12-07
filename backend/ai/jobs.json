@@ -1,0 +1,278 @@
+{
+  "sde": {
+    "requiredSkills": [
+      "C",
+      "C++",
+      "Python",
+      "Java",
+      "Data Structures and Algorithms",
+      "OOPS",
+      "Git"
+    ]
+  },
+  "frontend": {
+    "requiredSkills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Redux",
+      "Tailwind",
+      "Git"
+    ]
+  },
+  "backend": {
+    "requiredSkills": [
+      "Node.js",
+      "Express",
+      "MySQL",
+      "MongoDB",
+      "PostgreSQL",
+      "REST API",
+      "Git"
+    ]
+  },
+  "fullstack": {
+    "requiredSkills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "MySQL",
+      "Git"
+    ]
+  },
+  "dataAnalyst": {
+    "requiredSkills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Statistics",
+      "Data Visualization",
+      "Pandas",
+      "NumPy"
+    ]
+  },
+  "android": {
+    "requiredSkills": [
+      "Java",
+      "Kotlin",
+      "Android Studio",
+      "XML",
+      "Firebase",
+      "Git"
+    ]
+  },
+  "devops": {
+    "requiredSkills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "AWS",
+      "Shell Scripting"
+    ]
+  },
+  "cloud": {
+    "requiredSkills": [
+      "AWS",
+      "Azure",
+      "Google Cloud",
+      "VPC",
+      "IAM",
+      "Linux",
+      "Docker"
+    ]
+  },
+  "ml": {
+    "requiredSkills": [
+      "Python",
+      "Machine Learning",
+      "Pandas",
+      "NumPy",
+      "TensorFlow",
+      "Scikit-Learn",
+      "Statistics"
+    ]
+  },
+  "ai": {
+    "requiredSkills": [
+      "Python",
+      "Deep Learning",
+      "Neural Networks",
+      "TensorFlow",
+      "PyTorch",
+      "Machine Learning"
+    ]
+  },
+  "cybersecurity": {
+    "requiredSkills": [
+      "Networking",
+      "Firewalls",
+      "Linux",
+      "Penetration Testing",
+      "OWASP",
+      "Cryptography"
+    ]
+  },
+  "qa": {
+    "requiredSkills": [
+      "Manual Testing",
+      "Selenium",
+      "Automation",
+      "JMeter",
+      "Test Cases",
+      "Bug Tracking"
+    ]
+  },
+  "uiux": {
+    "requiredSkills": [
+      "Figma",
+      "Wireframing",
+      "Prototyping",
+      "UI Design",
+      "UX Research",
+      "Adobe XD"
+    ]
+  },
+  "flutter": {
+    "requiredSkills": [
+      "Dart",
+      "Flutter Framework",
+      "Firebase",
+      "REST API",
+      "Git"
+    ]
+  },
+  "ios": {
+    "requiredSkills": [
+      "Swift",
+      "Xcode",
+      "iOS SDK",
+      "UI Kit",
+      "SwiftUI",
+      "Git"
+    ]
+  },
+  "dataEngineer": {
+    "requiredSkills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Hadoop",
+      "Airflow",
+      "ETL Pipelines"
+    ]
+  },
+  "dba": {
+    "requiredSkills": [
+      "MySQL",
+      "PostgreSQL",
+      "Oracle",
+      "SQL Tuning",
+      "Backup & Recovery"
+    ]
+  },
+  "sysadmin": {
+    "requiredSkills": [
+      "Linux",
+      "Windows Server",
+      "Networking",
+      "Shell Scripting",
+      "Docker"
+    ]
+  },
+  "blockchain": {
+    "requiredSkills": [
+      "Solidity",
+      "Smart Contracts",
+      "Ethereum",
+      "Web3.js",
+      "Cryptography"
+    ]
+  },
+  "sre": {
+    "requiredSkills": [
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Monitoring",
+      "AWS",
+      "CI/CD"
+    ]
+  },
+  "javaDev": {
+    "requiredSkills": [
+      "Java",
+      "Spring Boot",
+      "Hibernate",
+      "MySQL",
+      "REST API",
+      "Git"
+    ]
+  },
+  "pythonDev": {
+    "requiredSkills": [
+      "Python",
+      "Django",
+      "Flask",
+      "REST API",
+      "PostgreSQL",
+      "Git"
+    ]
+  },
+  "dotnetDev": {
+    "requiredSkills": [
+      "C#",
+      ".NET Core",
+      "ASP.NET",
+      "SQL Server",
+      "Entity Framework",
+      "Git"
+    ]
+  },
+  "djangoDev": {
+    "requiredSkills": [
+      "Python",
+      "Django",
+      "REST Framework",
+      "MySQL",
+      "Git"
+    ]
+  },
+  "springbootDev": {
+    "requiredSkills": [
+      "Java",
+      "Spring Boot",
+      "Spring MVC",
+      "Hibernate",
+      "MySQL",
+      "Git"
+    ]
+  },
+  "mernDev": {
+    "requiredSkills": [
+      "MongoDB",
+      "Express.js",
+      "React",
+      "Node.js",
+      "JavaScript",
+      "Git"
+    ]
+  },
+  "meanDev": {
+    "requiredSkills": [
+      "MongoDB",
+      "Express.js",
+      "Angular",
+      "Node.js",
+      "TypeScript",
+      "Git"
+    ]
+  }
+}

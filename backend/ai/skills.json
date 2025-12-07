@@ -1,0 +1,7 @@
+{
+  "programming": ["C", "C++", "Python", "Java", "JavaScript", "Dart", "PHP"],
+  "frontend": ["HTML", "CSS", "React", "Flutter", "Tailwind", "Bootstrap"],
+  "backend": ["Node.js", "Express", "MySQL", "MongoDB", "JSP", "Firebase", "XAMPP", "JDBC"],
+  "tools": ["VS Code", "PyCharm", "Code::Blocks", "Git", "Docker"],
+  "softSkills": ["Team Collaboration", "Problem-Solving", "Analytical Thinking", "Adaptability", "Communication"]
+}
